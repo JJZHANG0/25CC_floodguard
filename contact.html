@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - FloodGuard Flood Barrier System</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <i class="fas fa-shield-alt"></i>
+                <span>FloodGuard</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="innovation.html">Innovation</a></li>
+                <li><a href="impact.html">Impact</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="page-hero-content">
+                <span class="page-tag">Contact Us</span>
+                <h1 class="page-title">Get In Touch</h1>
+                <p class="page-subtitle">Looking forward to partnering with you to protect communities</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Info -->
+    <section class="contact-info">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-card glass-card" data-aos="fade-up">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email</h3>
+                    <p>info@floodguard.com</p>
+                    <p>support@floodguard.com</p>
+                    <a href="mailto:info@floodguard.com" class="contact-link">Send Email <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="contact-card glass-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3>Phone</h3>
+                    <p>Customer Service: +1 (800) 555-0199</p>
+                    <p>Technical Support: +1 (800) 555-0188</p>
+                    <a href="tel:+18005550199" class="contact-link">Call Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="contact-card glass-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Address</h3>
+                    <p>Innovation Tech Park</p>
+                    <p>Hours: Mon-Fri 9:00-18:00</p>
+                    <a href="#" class="contact-link">View Map <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="contact-card glass-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="contact-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Social Media</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                    <a href="#" class="contact-link">Follow Us <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact-form-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get In Touch</span>
+                <h2>Send Us a Message</h2>
+                <p class="section-subtitle">Fill out the form and we'll get back to you soon</p>
+            </div>
+            
+            <div class="form-container">
+                <form class="contact-form glass-card" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Name *</label>
+                            <input type="text" id="name" name="name" required placeholder="Enter your name">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required placeholder="Enter your email">
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone</label>
+                            <input type="tel" id="phone" name="phone" placeholder="Enter your phone">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="organization">Organization/Company</label>
+                            <input type="text" id="organization" name="organization" placeholder="Enter your organization">
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">Subject *</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">Select a subject</option>
+                            <option value="product">Product Inquiry</option>
+                            <option value="purchase">Bulk Purchase</option>
+                            <option value="partnership">Partnership</option>
+                            <option value="technical">Technical Support</option>
+                            <option value="media">Media Inquiry</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="6" required placeholder="Please describe your needs or questions in detail"></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-submit">
+                        <span>Send Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                    
+                    <div class="form-message" id="formMessage"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Media & Press -->
+    <section class="media-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Media & Press</span>
+                <h2>In the News</h2>
+                <p class="section-subtitle">Thank you for your attention and support</p>
+            </div>
+            
+            <div class="media-grid">
+                <div class="media-item glass-card" data-aos="fade-up">
+                    <div class="media-icon">
+                        <i class="fas fa-newspaper"></i>
+                    </div>
+                    <span class="media-date">Feb 15, 2024</span>
+                    <h4>Innovative Flood Technology Gains Industry Recognition</h4>
+                    <p>FloodGuard's modular flood barrier system stands out in industry innovation competition, receiving high praise from judges.</p>
+                    <a href="#" class="media-link">Read Full Article <i class="fas fa-external-link-alt"></i></a>
+                </div>
+                
+                <div class="media-item glass-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="media-icon">
+                        <i class="fas fa-tv"></i>
+                    </div>
+                    <span class="media-date">Jan 20, 2024</span>
+                    <h4>Featured on Local TV</h4>
+                    <p>Team interviewed by local TV station, detailing product design philosophy and social impact goals.</p>
+                    <a href="#" class="media-link">Watch Video <i class="fas fa-external-link-alt"></i></a>
+                </div>
+                
+                <div class="media-item glass-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="media-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <span class="media-date">Dec 10, 2023</span>
+                    <h4>Wins Innovation Design Award</h4>
+                    <p>FloodGuard flood barrier system wins 2023 Social Innovation Design Award, recognizing team's innovative achievements.</p>
+                    <a href="#" class="media-link">Learn More <i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">FAQ</span>
+                <h2>Frequently Asked Questions</h2>
+                <p class="section-subtitle">Quick answers to common questions</p>
+            </div>
+            
+            <div class="faq-container">
+                <div class="faq-item glass-card" data-aos="fade-up">
+                    <div class="faq-question">
+                        <h4>What scenarios is the product suitable for?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>FloodGuard flood barrier system is suitable for residential properties, commercial facilities, municipal roads, industrial parks, and more. Especially ideal for emergency situations requiring rapid deployment and flexible protection range adjustment.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item glass-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="faq-question">
+                        <h4>Do I need professional training to use it?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>No. Our product is designed to be simple and easy to use, with 2-3 people able to deploy quickly. We provide detailed user instructions and video tutorials to ensure easy operation.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item glass-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="faq-question">
+                        <h4>What is the product's lifespan?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>The product can be reused 5-10 times with a storage life of about 5 years. After use, simply dry and it can be reused, significantly reducing long-term costs.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item glass-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="faq-question">
+                        <h4>How do I make a bulk purchase?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>For bulk purchases, please contact our sales team by phone or email. We offer customized solutions and competitive pricing, with on-site demonstrations and training available as needed.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content glass-card">
+                <h2>Have More Questions?</h2>
+                <p>Our team is ready to answer all your questions</p>
+                <div class="cta-buttons">
+                    <a href="#contactForm" class="btn btn-primary">
+                        <span>Send Message</span>
+                        <i class="fas fa-edit"></i>
+                    </a>
+                    <a href="tel:+18005550199" class="btn btn-outline">
+                        <span>Call Us</span>
+                        <i class="fas fa-phone"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>FloodGuard</span>
+                    </div>
+                    <p>Rapid Self-Locking Modular Flood Barrier System</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="innovation.html">Innovation</a></li>
+                        <li><a href="impact.html">Impact</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> info@floodguard.com</li>
+                        <li><i class="fas fa-phone"></i> +1 (800) 555-0199</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Innovation Tech Park</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Get the latest product updates and flood safety tips</p>
+                    <div class="newsletter">
+                        <input type="email" placeholder="Enter your email">
+                        <button><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 FloodGuard. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
